@@ -3,7 +3,7 @@
 
 # Hi there, I'm Arthur! 👋
 
-### Computer Engineering Student | Software Development | AI & Data Science
+### Computer Engineering Student | Software Development | AI & Data Science | Game Development
 
 Double Degree Student at **Grenoble INP – Esisar 🇫🇷** and **UFPE 🇧🇷**
 
@@ -19,7 +19,7 @@ Double Degree Student at **Grenoble INP – Esisar 🇫🇷** and **UFPE 🇧�
 
 I'm a Brazilian Computer Engineering student currently pursuing a **double degree at Grenoble INP – Esisar (France) and the Federal University of Pernambuco – UFPE (Brazil)**.
 
-I'm passionate about **software engineering, artificial intelligence, and data science**, with hands-on experience in mobile application development, machine learning, and collaborative software projects.
+I'm passionate about **software engineering, artificial intelligence, data science and game develepoment**, with hands-on experience in mobile application development, machine learning, and collaborative software projects.
 
 Previously, I worked as an **iOS Developer at the Apple Developer Academy**, where I gained experience in Swift, SwiftUI, user-centered design, and agile development methodologies.
 
@@ -27,7 +27,7 @@ Previously, I worked as an **iOS Developer at the Apple Developer Academy**, whe
 - 💻 Interested in Software Engineering, Data Science, and AI.
 - 📱 Experienced in iOS development with Swift and SwiftUI.
 - 🤝 Enjoy working in multidisciplinary teams and solving real-world problems.
-- 🌍 Languages: Portuguese (native), English (C1), French (B2), Japanese (B1).
+- 🌍 Languages: Portuguese (native), English (C1), French (B2), Japanese (B1), Italian (A2).
 - 📍 Based in Valence, France.
 
 ---
